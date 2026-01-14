@@ -1,0 +1,39 @@
+# Unreal Engine project ignores
+# Generated project files
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.VC.opendb
+*.vscode/**
+.vs/
+
+# Binary and derived data
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Plugin build artefacts
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+Plugins/*/DerivedDataCache/
+
+# Build products from packaged exports
+Build/Windows*/
+Build/Linux*/
+Build/Mac*/
+Build/Android*/
+Build/IOS*/
+Build/TVOS*/
+Build/HoloLens*/
+
+# Logs and crash reports
+*.log
+*.dmp
+*.mdmp
+
+# Misc platform noise
+.DS_Store
+Thumbs.db
